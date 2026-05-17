@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Churn Prediction</title>
+</head>
+<body>
+
+    <h1>Customer Churn Prediction</h1>
+
+    <form action="/predict" method="post">
+
+        <label>Gender (0 = Female, 1 = Male)</label><br>
+        <input type="number" name="gender"><br><br>
+
+        <label>Senior Citizen (0 = No, 1 = Yes)</label><br>
+        <input type="number" name="SeniorCitizen"><br><br>
+
+        <label>Tenure</label><br>
+        <input type="number" name="tenure"><br><br>
+
+        <label>Monthly Charges</label><br>
+        <input type="number" step="0.01" name="MonthlyCharges"><br><br>
+
+        <label>Total Charges</label><br>
+        <input type="number" step="0.01" name="TotalCharges"><br><br>
+
+        <input type="submit" value="Predict">
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
